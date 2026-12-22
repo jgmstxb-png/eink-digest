@@ -2,48 +2,112 @@
 <rss version="2.0"><channel>
 <title>首长每日精选</title>
 <link>https://jgmstxb-png.github.io/eink-digest/today.xml</link>
-<description>四道闸门筛出 54 篇 · 2026-12-22</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:06:15 +0000</lastBuildDate>
+<description>四道闸门筛出 53 篇 · 2026-12-22</description>
+<lastBuildDate>Tue, 22 Dec 2026 04:14:12 +0000</lastBuildDate>
 <language>zh-cn</language>
 <item>
-<title>Anthropic，吃完了开源的饭，开始掀桌子</title>
-<link>https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&amp;amp;utm_medium=article</link>
-<guid isPermaLink="false">2f4248a48fa2afc3ca984d51386dc1d2</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+<title>微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local</title>
+<link>https://www.infoq.cn/article/ETbwaU4keG9MJB80vuRt?utm_source=rss&amp;amp;utm_medium=article</link>
+<guid isPermaLink="false">a92cb01e68dffb9eae30c38404341ebe</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 <category>AI与工具</category>
-<description>【AI与工具】InfoQ中文 · 4081 字</description>
+<description>【AI与工具】InfoQ中文 · 1727 字</description>
 </item>
 <item>
-<title>Claude 5.6 深夜登场：能力越来越强，禁区越来越多</title>
-<link>https://www.ifanr.com/1703387?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-<guid isPermaLink="false">2f99ff665b25cc7d18a30bf7c425df10</guid>
-<pubDate>Mon, 21 Dec 2026 23:01:10 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】爱范儿 · 3032 字</description>
-</item>
-<item>
-<title>SpaceX 星舰第 16 次试飞：时隔近两年成功回收助推器</title>
-<link>https://www.ithome.com/1/045/426.htm</link>
-<guid isPermaLink="false">7307f87db8f9a46d7fec84f8eb462a80</guid>
-<pubDate>Mon, 21 Dec 2026 22:52:36 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】IT之家 · 2021 字</description>
-</item>
-<item>
-<title>微软晒 Win11 今年改进：8GB 内存 PC 多任务提速 40%、任务栏支持四边贴靠等</title>
-<link>https://www.ithome.com/1/045/425.htm</link>
-<guid isPermaLink="false">fc3faa1e3902cbbc8fcd53b5681927ea</guid>
-<pubDate>Mon, 21 Dec 2026 22:35:00 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】IT之家 · 750 字</description>
-</item>
-<item>
-<title>The unreasonable effectiveness of affine transformations</title>
-<link>https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</link>
-<guid isPermaLink="false">b3a0009bc75dd394182d554c695cf91a</guid>
-<pubDate>Mon, 21 Dec 2026 22:14:26 +0000</pubDate>
+<title>Anthropic 敦促开发者从智能体治理框架中移除过时的结构</title>
+<link>https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&amp;amp;utm_medium=article</link>
+<guid isPermaLink="false">ecfa46e8bf46a5fdc39e9a7686a985be</guid>
+<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
 <category>AI与工具</category>
-<description>【AI与工具】Hacker News · 4092 字</description>
+<description>【AI与工具】InfoQ中文 · 1189 字</description>
+</item>
+<item>
+<title>AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察</title>
+<link>https://www.tmtpost.com/8248997.html</link>
+<guid isPermaLink="false">e5704f7b0ea9ea5e7ccacfb0d6772213</guid>
+<pubDate>Tue, 22 Dec 2026 03:58:00 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】钛媒体 · 2527 字</description>
+</item>
+<item>
+<title>阿里宣布全国首个“Token 自由岛”落地浙江黄龙岛，登岛即可免费申领一年 AI 会员</title>
+<link>https://www.ithome.com/1/045/545.htm</link>
+<guid isPermaLink="false">4dbd0b4d0afa4a6eec7ab22a2e13fa16</guid>
+<pubDate>Tue, 22 Dec 2026 03:53:28 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】IT之家 · 439 字</description>
+</item>
+<item>
+<title>Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假</title>
+<link>https://www.ithome.com/1/045/544.htm</link>
+<guid isPermaLink="false">651d2cb01a1809255db887a300a92075</guid>
+<pubDate>Tue, 22 Dec 2026 03:50:07 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】IT之家 · 874 字</description>
+</item>
+<item>
+<title>Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+<link>https://github.com/day50-dev/unrefuse</link>
+<guid isPermaLink="false">16e0dfdd9f49eeb1791fbe515a084766</guid>
+<pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】Hacker News · 781 字</description>
+</item>
+<item>
+<title>AI短剧横扫海外，为什么还是不赚钱？</title>
+<link>https://www.tmtpost.com/8248926.html</link>
+<guid isPermaLink="false">b42cf23cd8afe470dbe4a22badb7a74b</guid>
+<pubDate>Tue, 22 Dec 2026 03:33:12 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】钛媒体 · 4372 字</description>
+</item>
+<item>
+<title>上岛送 Token！全国首个「Token自由岛」开服了，速来打卡</title>
+<link>https://www.ifanr.com/1703561?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+<guid isPermaLink="false">96274cf1df3c9d2f94c0d0c8c84d2c80</guid>
+<pubDate>Tue, 22 Dec 2026 03:32:24 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】爱范儿 · 3288 字</description>
+</item>
+<item>
+<title>终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活</title>
+<link>https://www.ifanr.com/1703310?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+<guid isPermaLink="false">c010a79e91f7e6389d06489e4eb56a88</guid>
+<pubDate>Tue, 22 Dec 2026 03:20:05 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】爱范儿 · 3389 字</description>
+</item>
+<item>
+<title>回顾 2026 这一年，我的远程工作、开源与商业化</title>
+<link>https://sspai.com/post/121051</link>
+<guid isPermaLink="false">7e003737f630b5cf0bc980ff18e9ef07</guid>
+<pubDate>Tue, 22 Dec 2026 03:04:09 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】少数派 · 10017 字</description>
+</item>
+<item>
+<title>元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场</title>
+<link>https://www.qbitai.com/2026/12/518584.html</link>
+<guid isPermaLink="false">134483e40f89d36e959c87a1bee02e58</guid>
+<pubDate>Tue, 22 Dec 2026 01:43:14 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】量子位 · 1926 字</description>
+</item>
+<item>
+<title>MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come</title>
+<link>https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come</link>
+<guid isPermaLink="false">84adf3d47b37e1cf0fba583f53839171</guid>
+<pubDate>Tue, 22 Dec 2026 00:20:15 +0000</pubDate>
+<category>军事航空</category>
+<description>【军事航空】美国战区观察（The War Zone） · 1411 字</description>
+</item>
+<item>
+<title>Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’</title>
+<link>https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/</link>
+<guid isPermaLink="false">fa1f34188879fea4215a8387f15a78fd</guid>
+<pubDate>Mon, 21 Dec 2026 23:43:48 +0000</pubDate>
+<category>科普影像</category>
+<description>【科普影像】NASA 新闻 · 673 字</description>
 </item>
 <item>
 <title>NASA Awards Contracts to Expand Moon Base Development</title>
@@ -52,22 +116,6 @@
 <pubDate>Mon, 21 Dec 2026 22:06:50 +0000</pubDate>
 <category>科普影像</category>
 <description>【科普影像】NASA 新闻 · 565 字</description>
-</item>
-<item>
-<title>Meta allegedly seeded 82 TB of pirated books via Anna&#x27;s Archive in largest known</title>
-<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months</link>
-<guid isPermaLink="false">e6ef2a2002f556e4fb521dfc9396b2e6</guid>
-<pubDate>Mon, 21 Dec 2026 22:00:36 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】Hacker News · 528 字</description>
-</item>
-<item>
-<title>NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers</title>
-<link>https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/</link>
-<guid isPermaLink="false">899e1a5ee811cfac1a86464daae0d7bb</guid>
-<pubDate>Mon, 21 Dec 2026 21:27:20 +0000</pubDate>
-<category>科普影像</category>
-<description>【科普影像】NASA 新闻 · 458 字</description>
 </item>
 <item>
 <title>Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended</title>
@@ -84,14 +132,6 @@
 <pubDate>Mon, 21 Dec 2026 21:03:42 +0000</pubDate>
 <category>军事航空</category>
 <description>【军事航空】Naval News · 455 字</description>
-</item>
-<item>
-<title>Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge</title>
-<link>https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge</link>
-<guid isPermaLink="false">06dbc71b8dc772c3f9a84679598c6a7b</guid>
-<pubDate>Mon, 21 Dec 2026 19:56:33 +0000</pubDate>
-<category>军事航空</category>
-<description>【军事航空】美国战区观察（The War Zone） · 1997 字</description>
 </item>
 <item>
 <title>前额叶“下线”？科学家找到无创干预新路径</title>
@@ -118,14 +158,6 @@
 <description>【军事航空】美国海军学会（USNI News） · 709 字</description>
 </item>
 <item>
-<title>砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027</title>
-<link>https://www.qbitai.com/2026/12/518444.html</link>
-<guid isPermaLink="false">025469f4742ea3749c9336821adabdfc</guid>
-<pubDate>Mon, 21 Dec 2026 18:42:33 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】量子位 · 4990 字</description>
-</item>
-<item>
 <title>US Navy’s MQ-25A Stingray flies nearly 900 miles nonstop for first ferry flight</title>
 <link>https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/</link>
 <guid isPermaLink="false">09d3bdc3c6a2533fc9b302635800b46c</guid>
@@ -134,36 +166,12 @@
 <description>【军事航空】Defense News · 407 字</description>
 </item>
 <item>
-<title>终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍</title>
-<link>https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z?utm_source=rss&amp;amp;utm_medium=article</link>
-<guid isPermaLink="false">d5b2df049d5a7b40fc1de6bf29d5b499</guid>
-<pubDate>Mon, 21 Dec 2026 17:50:48 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】InfoQ中文 · 4041 字</description>
-</item>
-<item>
-<title>OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子</title>
-<link>https://www.ifanr.com/1703355?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-<guid isPermaLink="false">c2086f5735ef2cbd2df10890bee59afe</guid>
-<pubDate>Mon, 21 Dec 2026 17:07:13 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】爱范儿 · 2971 字</description>
-</item>
-<item>
 <title>darktable 5.8.0 释出</title>
 <link>https://www.solidot.org/story?sid=86226</link>
 <guid isPermaLink="false">66a715e059f93479f232c6d499397ca9</guid>
 <pubDate>Mon, 21 Dec 2026 16:27:57 +0000</pubDate>
 <category>AI与工具</category>
-<description>【AI与工具】Solidot · 410 字</description>
-</item>
-<item>
-<title>China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets</title>
-<link>https://www.tmtpost.com/8248645.html</link>
-<guid isPermaLink="false">fdfcb3b4eafa9aea90c0ef279af1d087</guid>
-<pubDate>Mon, 21 Dec 2026 15:43:14 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】钛媒体 · 2517 字</description>
+<description>【AI与工具】Solidot · 414 字</description>
 </item>
 <item>
 <title>Marcurius Wins $28M Award to Build Production USVs for USSOCOM</title>
@@ -196,22 +204,6 @@
 <pubDate>Mon, 21 Dec 2026 11:15:00 +0000</pubDate>
 <category>AI与工具</category>
 <description>【AI与工具】雷峰网 · 4488 字</description>
-</item>
-<item>
-<title>派评 | 近期值得关注的 App</title>
-<link>https://sspai.com/post/121178</link>
-<guid isPermaLink="false">90d544aaf440f30790a57bdd03b0d924</guid>
-<pubDate>Mon, 21 Dec 2026 09:29:33 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】少数派 · 5370 字</description>
-</item>
-<item>
-<title>［黑盒觀測報告 #04］如果孤獨不只是你的問題</title>
-<link>https://theinitium.com/the-fragment-exchange-forth-note/</link>
-<guid isPermaLink="false">7291a67274e762b90ac8c6b4717dc412</guid>
-<pubDate>Sat, 19 Dec 2026 14:00:00 +0000</pubDate>
-<category>时事财经</category>
-<description>【时事财经】端传媒 · 2183 字</description>
 </item>
 <item>
 <title>2026年度字词，揭晓！【看世界·新闻早知道】</title>
