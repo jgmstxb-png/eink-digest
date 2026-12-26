@@ -2,88 +2,168 @@
 <rss version="2.0"><channel>
 <title>首长每日精选</title>
 <link>https://jgmstxb-png.github.io/eink-digest/today.xml</link>
-<description>四道闸门筛出 50 篇 · 2026-12-25</description>
-<lastBuildDate>Fri, 25 Dec 2026 03:23:13 +0000</lastBuildDate>
+<description>四道闸门筛出 48 篇 · 2026-12-26</description>
+<lastBuildDate>Sat, 26 Dec 2026 03:22:44 +0000</lastBuildDate>
 <language>zh-cn</language>
 <item>
-<title>亚马逊云科技让 Aurora 直接同步到 S3 Tables</title>
-<link>https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&amp;amp;utm_medium=article</link>
-<guid isPermaLink="false">8d720982cd2a7f6f56f2fd1a4a3d4939</guid>
+<title>Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包</title>
+<link>https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&amp;amp;utm_medium=article</link>
+<guid isPermaLink="false">c0f9337b3e65b2e585b5c4da5a52e054</guid>
+<pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】InfoQ中文 · 1458 字</description>
+</item>
+<item>
+<title>复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践</title>
+<link>https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&amp;amp;utm_medium=article</link>
+<guid isPermaLink="false">5b55c3b9c8e4fc9958a2aeb7f2f945cb</guid>
+<pubDate>Sat, 26 Dec 2026 10:01:14 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】InfoQ中文 · 7795 字</description>
+</item>
+<item>
+<title>【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……</title>
+<link>https://www.tmtpost.com/8253848.html</link>
+<guid isPermaLink="false">77dc4fdebe20cb2eeabece7dac38075b</guid>
+<pubDate>Sat, 26 Dec 2026 03:02:28 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】钛媒体 · 4088 字</description>
+</item>
+<item>
+<title>Skeuse 项目新进展：苹果 iPhone 6s/Plus 也能够运行 iOS 6.1.4</title>
+<link>https://www.ithome.com/1/047/812.htm</link>
+<guid isPermaLink="false">55cf05647a82ac0892cbd531c3f307cd</guid>
+<pubDate>Sat, 26 Dec 2026 02:50:57 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】IT之家 · 539 字</description>
+</item>
+<item>
+<title>未发布游戏被 Claude AI 约 20 分钟复刻，开发者称“非常沮丧和焦虑”</title>
+<link>https://www.ithome.com/1/047/811.htm</link>
+<guid isPermaLink="false">04b4273441dd8304cb6e555ff38d1895</guid>
+<pubDate>Sat, 26 Dec 2026 02:42:54 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】IT之家 · 720 字</description>
+</item>
+<item>
+<title>PICO卖到15999，AI能救VR吗？</title>
+<link>https://www.tmtpost.com/8253789.html</link>
+<guid isPermaLink="false">19bcbc6710369caa40a531de719120eb</guid>
+<pubDate>Sat, 26 Dec 2026 02:33:35 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】钛媒体 · 4492 字</description>
+</item>
+<item>
+<title>Claude被发现偷删训练数据！A社也承认了</title>
+<link>https://www.qbitai.com/2026/12/519593.html</link>
+<guid isPermaLink="false">077db45d504164e452ff577b48a31390</guid>
+<pubDate>Sat, 26 Dec 2026 01:57:19 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】量子位 · 2400 字</description>
+</item>
+<item>
+<title>Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index</title>
+<link>https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</link>
+<guid isPermaLink="false">b7b927c54b10af70b5cda09e85f41871</guid>
+<pubDate>Sat, 26 Dec 2026 01:55:21 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】Hacker News · 871 字</description>
+</item>
+<item>
+<title>早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻</title>
+<link>https://www.ifanr.com/1704652?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+<guid isPermaLink="false">2c697bee398b2df40cd15f7955e21cd1</guid>
+<pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+<category>数码消费</category>
+<description>【数码消费】爱范儿 · 3758 字</description>
+</item>
+<item>
+<title>2026年度圖片回顧：波折反覆、潮流湧動</title>
+<link>https://theinitium.com/20261226-photo-of-the-year-2026/</link>
+<guid isPermaLink="false">3972ae7d66ae05e821e345b1da3c8ee6</guid>
+<pubDate>Fri, 25 Dec 2026 22:59:00 +0000</pubDate>
+<category>时事财经</category>
+<description>【时事财经】端传媒 · 4533 字</description>
+</item>
+<item>
+<title>NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report</title>
+<link>https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report</link>
+<guid isPermaLink="false">2eed1f106ea9953ef33b49d1a9564b94</guid>
+<pubDate>Fri, 25 Dec 2026 20:19:31 +0000</pubDate>
+<category>军事航空</category>
+<description>【军事航空】美国战区观察（The War Zone） · 610 字</description>
+</item>
+<item>
+<title>好奇号漫游车创造火星表面运行时长记录</title>
+<link>https://www.solidot.org/story?sid=86259</link>
+<guid isPermaLink="false">d21393afa8a262d88fd21f037dab4bcf</guid>
+<pubDate>Fri, 25 Dec 2026 16:09:56 +0000</pubDate>
+<category>AI与工具</category>
+<description>【AI与工具】Solidot · 475 字</description>
+</item>
+<item>
+<title>USNI News 2026 Dateline Tracker</title>
+<link>https://news.usni.org/2026/12/25/usni-news-2026-dateline-tracker</link>
+<guid isPermaLink="false">d48ecc6b2d72749088b12f0ec6d078c0</guid>
+<pubDate>Fri, 25 Dec 2026 14:54:28 +0000</pubDate>
+<category>军事航空</category>
+<description>【军事航空】美国海军学会（USNI News） · 2390 字</description>
+</item>
+<item>
+<title>USNI News Western Pacific Pulse: Dec. 25, 2026</title>
+<link>https://news.usni.org/2026/12/25/usni-news-western-pacific-pulse-dec-25-2026</link>
+<guid isPermaLink="false">44b63c959380618492bf652af5beb494</guid>
+<pubDate>Fri, 25 Dec 2026 14:44:39 +0000</pubDate>
+<category>军事航空</category>
+<description>【军事航空】美国海军学会（USNI News） · 1040 字</description>
+</item>
+<item>
+<title>這一週，不漏讀： 南韓學生再上街頭</title>
+<link>https://theinitium.com/20261225-weekly/</link>
+<guid isPermaLink="false">7ad316c843aabdaa5749643aca4d0828</guid>
 <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】InfoQ中文 · 1051 字</description>
+<category>时事财经</category>
+<description>【时事财经】端传媒 · 476 字</description>
 </item>
 <item>
-<title>编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？</title>
-<link>https://www.infoq.cn/article/CctVJ3b8ja7AOIA4Hrgy?utm_source=rss&amp;amp;utm_medium=article</link>
-<guid isPermaLink="false">33cee34a5f08199d15423dbb2d456c28</guid>
-<pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】InfoQ中文 · 4185 字</description>
+<title>Japan Approves Record Draft Defense Budget with VLS Submarine Plans</title>
+<link>https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/</link>
+<guid isPermaLink="false">9bdc95ebdba5381adc8cf7f58860ea23</guid>
+<pubDate>Fri, 25 Dec 2026 10:36:14 +0000</pubDate>
+<category>军事航空</category>
+<description>【军事航空】Naval News · 1111 字</description>
 </item>
 <item>
-<title>AI进车企车间什么能做，什么不能做？</title>
-<link>https://www.tmtpost.com/8252754.html</link>
-<guid isPermaLink="false">bd09a29582f301de506ddf3b9d2c12e2</guid>
-<pubDate>Fri, 25 Dec 2026 03:15:24 +0000</pubDate>
+<title>本周看什么 | 最近值得一看的 10 部作品</title>
+<link>https://sspai.com/post/121577</link>
+<guid isPermaLink="false">2fc62938088ccaec1d5665ec482b3975</guid>
+<pubDate>Fri, 25 Dec 2026 10:03:41 +0000</pubDate>
 <category>AI与工具</category>
-<description>【AI与工具】钛媒体 · 3480 字</description>
+<description>【AI与工具】少数派 · 6624 字</description>
 </item>
 <item>
-<title>曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测</title>
-<link>https://www.ithome.com/1/047/326.htm</link>
-<guid isPermaLink="false">c826670bb3495b6cf5a3d6522c098856</guid>
-<pubDate>Fri, 25 Dec 2026 02:53:36 +0000</pubDate>
+<title>【不端著 Podcast EP07】AI 時代，如何打獵式生存？如何去愛？｜2026 年終對談：吳曉樂 x 李大貓 x 袁長庚</title>
+<link>https://theinitium.com/20261225-initium-audio-2026-year-end-talk/</link>
+<guid isPermaLink="false">0930e3398620a7052bad8791dadcdd7e</guid>
+<pubDate>Fri, 25 Dec 2026 09:30:00 +0000</pubDate>
+<category>时事财经</category>
+<description>【时事财经】端传媒 · 494 字</description>
+</item>
+<item>
+<title>花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感</title>
+<link>https://www.ifanr.com/1704388?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
+<guid isPermaLink="false">84a5a17f1fbf7ef10f97d3c573db09e5</guid>
+<pubDate>Fri, 25 Dec 2026 08:54:45 +0000</pubDate>
 <category>数码消费</category>
-<description>【数码消费】IT之家 · 769 字</description>
+<description>【数码消费】爱范儿 · 2938 字</description>
 </item>
 <item>
-<title>具身大脑之争，中联重科把模型装进挖掘机</title>
-<link>https://www.tmtpost.com/8249409.html</link>
-<guid isPermaLink="false">31223a3ded216a1f8ec5168d7acd74af</guid>
-<pubDate>Fri, 25 Dec 2026 02:49:59 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】钛媒体 · 3295 字</description>
-</item>
-<item>
-<title>消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同</title>
-<link>https://www.ithome.com/1/047/325.htm</link>
-<guid isPermaLink="false">8c1f83c1dfff6868c0fa402e9c5cf881</guid>
-<pubDate>Fri, 25 Dec 2026 02:45:52 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】IT之家 · 583 字</description>
-</item>
-<item>
-<title>OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</title>
-<link>https://www.qbitai.com/2026/12/519354.html</link>
-<guid isPermaLink="false">7f55bb6136707943b3447eff5b07a317</guid>
-<pubDate>Fri, 25 Dec 2026 01:13:15 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】量子位 · 3251 字</description>
-</item>
-<item>
-<title>Meta&#x27;s legal exposure for spammy ads isn&#x27;t going away quickly</title>
-<link>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</link>
-<guid isPermaLink="false">5b2428e7396cfff33b195dee93583c64</guid>
-<pubDate>Fri, 25 Dec 2026 01:04:56 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】Hacker News · 1263 字</description>
-</item>
-<item>
-<title>派早报：腾讯混元发布 Hy4.1 flash 模型等</title>
-<link>https://sspai.com/post/121513</link>
-<guid isPermaLink="false">8db3fa0787f3425987f1b23a545f85f3</guid>
-<pubDate>Fri, 25 Dec 2026 00:49:03 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】少数派 · 4509 字</description>
-</item>
-<item>
-<title>早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨</title>
-<link>https://www.ifanr.com/1704501?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-<guid isPermaLink="false">a759ed99ec43004fa2471c5fdf6e7b64</guid>
-<pubDate>Fri, 25 Dec 2026 00:38:11 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】爱范儿 · 4356 字</description>
+<title>APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/</link>
+<guid isPermaLink="false">1761cc44f2bf4a731f27ae77ce2a8dd6</guid>
+<pubDate>Fri, 25 Dec 2026 05:05:00 +0000</pubDate>
+<category>科普影像</category>
+<description>【科普影像】NASA 新闻 · 253 字</description>
 </item>
 <item>
 <title>科技爱好者周刊（第 425 期）：数学末日</title>
@@ -118,36 +198,12 @@
 <description>【军事航空】美国战区观察（The War Zone） · 1107 字</description>
 </item>
 <item>
-<title>Anthropic 新模型拒绝回答数学问题</title>
-<link>https://www.solidot.org/story?sid=86251</link>
-<guid isPermaLink="false">a3cf190bc0db8a04f0d36db0e82e6bea</guid>
-<pubDate>Thu, 24 Dec 2026 16:22:35 +0000</pubDate>
-<category>AI与工具</category>
-<description>【AI与工具】Solidot · 569 字</description>
-</item>
-<item>
 <title>一条爆火的寻人帖下面，这位教授的学生在评论区组团“夸夸”</title>
 <link>https://news.sciencenet.cn/htmlnews/2026/12/576842.shtm</link>
 <guid isPermaLink="false">47c92e8a20908fa70201eb4b524fddae</guid>
 <pubDate>Thu, 24 Dec 2026 15:39:14 +0000</pubDate>
 <category>科普影像</category>
 <description>【科普影像】科学网 · 2627 字</description>
-</item>
-<item>
-<title>“不能说我是水课啊！”人大副教授直面网络“差评”</title>
-<link>https://news.sciencenet.cn/htmlnews/2026/12/576840.shtm</link>
-<guid isPermaLink="false">43c553321a74c5445c23ba927b6ffe2f</guid>
-<pubDate>Thu, 24 Dec 2026 15:38:11 +0000</pubDate>
-<category>科普影像</category>
-<description>【科普影像】科学网 · 2638 字</description>
-</item>
-<item>
-<title>2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢</title>
-<link>https://www.ifanr.com/1704472?utm_source=rss&amp;amp;utm_medium=rss&amp;amp;utm_campaign</link>
-<guid isPermaLink="false">020ba31f2de0b2cc97c97e11b40abcb7</guid>
-<pubDate>Thu, 24 Dec 2026 15:28:35 +0000</pubDate>
-<category>数码消费</category>
-<description>【数码消费】爱范儿 · 2427 字</description>
 </item>
 <item>
 <title>Juiced Scrambler Mini review: This is THE e-bike I’d actually recommend for your teenager</title>
@@ -158,84 +214,12 @@
 <description>【汽车】Electrek · 82 字</description>
 </item>
 <item>
-<title>EU Funds Continental Development for Corvettes, Unmanned Surface Vessels</title>
-<link>https://news.usni.org/2026/12/24/eu-funds-continental-development-for-corvettes-unmanned-surface-vessels</link>
-<guid isPermaLink="false">19e86f667c5f59b6034c4c2890b88a43</guid>
-<pubDate>Thu, 24 Dec 2026 15:02:41 +0000</pubDate>
-<category>军事航空</category>
-<description>【军事航空】美国海军学会（USNI News） · 1022 字</description>
-</item>
-<item>
-<title>Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&amp;A</title>
-<link>https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/</link>
-<guid isPermaLink="false">bbf9488b6ef71cf39b48ff4ed95ef5f3</guid>
-<pubDate>Thu, 24 Dec 2026 11:53:30 +0000</pubDate>
-<category>军事航空</category>
-<description>【军事航空】Defense News · 539 字</description>
-</item>
-<item>
-<title>南韓大學生為何串連示威？大法院長彈劾案引爆青年反彈共同民主黨｜Whatsnew</title>
-<link>https://theinitium.com/20261224-whatsnew-korea-student-protest-chieh-justice-impeachment/</link>
-<guid isPermaLink="false">a75e4621f27dbfae0dda1aed6faa0970</guid>
-<pubDate>Thu, 24 Dec 2026 11:35:00 +0000</pubDate>
-<category>时事财经</category>
-<description>【时事财经】端传媒 · 2851 字</description>
-</item>
-<item>
 <title>NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere</title>
 <link>https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/</link>
 <guid isPermaLink="false">3a1b0d8ff9d3856caf1a972e3b7f3434</guid>
 <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
 <category>科普影像</category>
 <description>【科普影像】NASA 新闻 · 1142 字</description>
-</item>
-<item>
-<title>第二期駐場評論人來了！時代改變，過去的人生劇本還適用嗎？</title>
-<link>https://theinitium.com/ask-resident-columnist/</link>
-<guid isPermaLink="false">f2c96ee1b48436e34c6639fd1be45d73</guid>
-<pubDate>Thu, 24 Dec 2026 08:40:06 +0000</pubDate>
-<category>时事财经</category>
-<description>【时事财经】端传媒 · 1101 字</description>
-</item>
-<item>
-<title>義大利知名古典人文學院涉長期性侵外籍學生，公共資助引發質疑｜Whatsnew</title>
-<link>https://theinitium.com/20261224-whatsnew-italy-latin-academy-sexual-abuse-allegations/</link>
-<guid isPermaLink="false">b49dfd1272e59e93e91cb6387f421b9a</guid>
-<pubDate>Thu, 24 Dec 2026 08:30:00 +0000</pubDate>
-<category>时事财经</category>
-<description>【时事财经】端传媒 · 2345 字</description>
-</item>
-<item>
-<title>NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow</title>
-<link>https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request</link>
-<guid isPermaLink="false">6d524f929f1eab62faaaf2ea0f2b3636</guid>
-<pubDate>Wed, 23 Dec 2026 21:30:47 +0000</pubDate>
-<category>军事航空</category>
-<description>【军事航空】美国战区观察（The War Zone） · 709 字</description>
-</item>
-<item>
-<title>Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat</title>
-<link>https://electrek.co/2026/12/23/rivian-r2-with-point-to-point-autonomy-is-electreks-2026-vehicle-of-the-year-and-a-real-model-y-threat/</link>
-<guid isPermaLink="false">82e82ee5bc39793ee63039596aab9071</guid>
-<pubDate>Wed, 23 Dec 2026 20:08:56 +0000</pubDate>
-<category>汽车</category>
-<description>【汽车】Electrek · 99 字</description>
-</item>
-<item>
-<title>EcoFlow RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218, Segway Max G2 e-scooter $630, more</title>
-<link>https://electrek.co/2026/12/23/ecoflow-river-256wh-and-512wh-gen4-power-stations/</link>
-<guid isPermaLink="false">31d2dccd2c09f51a673a29027f930b3a</guid>
-<pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-<category>汽车</category>
-<description>【汽车】Electrek · 147 字</description>
-</item>
-<item>
-<title>Japan Revises Security Strategies, Introduces Industrial Base Strategy</title>
-<link>https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy</link>
-<guid isPermaLink="false">0326a50bbd04b48b6417a2a7d092db12</guid>
-<pubDate>Wed, 23 Dec 2026 17:36:02 +0000</pubDate>
-<category>军事航空</category>
-<description>【军事航空】美国海军学会（USNI News） · 1414 字</description>
 </item>
 <item>
 <title>日本网络出现“我不支持高市，高市是二战后最差首相”接龙，多位日本名人参与【看世界·新闻早知道】</title>
